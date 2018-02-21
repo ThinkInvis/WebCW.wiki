@@ -1,1 +1,0 @@
-This page lists all temporary wiki pages used for WIP/planned features.
